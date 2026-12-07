@@ -1,0 +1,32 @@
+body {
+  background-color: #eef2f7;
+}
+
+.nav-link {
+  color: #333;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 10px;
+}
+
+.nav-link.active {
+  color: blue;
+  background-color: #e7f1ff;
+  border-radius: 6px;
+}
+
+.card {
+  max-width: 650px;
+  margin: auto;
+  border-radius: 15px;
+}
+
+#heading {
+  font-size: 30px;
+  transition: background-color 0.3s;
+}
+
+#message {
+  color: green;
+  font-weight: 500;
+}

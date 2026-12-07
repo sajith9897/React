@@ -1,0 +1,22 @@
+body {
+  background-color: #eef2f7;
+}
+
+.card {
+  max-width: 600px;
+  margin: auto;
+  border-radius: 15px;
+}
+
+#heading {
+  max-width: 600px;
+  margin: auto;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+#message {
+  color: green;
+}

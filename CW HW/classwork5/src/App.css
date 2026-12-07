@@ -1,0 +1,19 @@
+body {
+  background-color: #eef2f7;
+}
+
+.card {
+  max-width: 550px;
+  margin: auto;
+  border-radius: 15px;
+}
+
+.list-group-item a {
+  text-decoration: none;
+  font-size: 18px;
+  color: #333;
+}
+
+.list-group-item:hover {
+  background-color: #e7f1ff;
+}
